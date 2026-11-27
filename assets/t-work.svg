@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
+<defs><linearGradient id="u" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+<text x="4" y="34" font-family="'Fira Code','SFMono-Regular',Consolas,monospace" font-size="26" font-weight="700" fill="#5eead4">&gt;</text>
+<text x="34" y="34" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#e6edf3">featured work</text>
+<rect x="4" y="46" width="0" height="3" rx="1.5" fill="url(#u)"><animate attributeName="width" values="0;992" dur="1.6s" fill="freeze"/></rect>
+</svg>
